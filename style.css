@@ -191,17 +191,6 @@ h1, h2, h3, h4 {
   object-position: top !important;
 }
 
-<article class="card-servico" data-categoria="cabelo">
-  <img src="../img/servico-cabelo.jpg" alt="Corte de cabelo" class="card-servico-img">
-  <h3>Corte de cabelo</h3>
-  <p>A partir de R$ 80,00</p>
-  <a href="servico-detalhe.html" class="link-servico">Ver detalhes</a>
-  
-  <!-- BOTÃO DE FAVORITO NOVO -->
-  <button class="btn-favorito" onclick="this.classList.toggle('favoritado')" aria-label="Favoritar serviço">❤️</button>
-</article>
-
-
 /* Estilos da Galeria */
 .galeria-flex {
   display: flex;

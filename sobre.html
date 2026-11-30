@@ -99,7 +99,7 @@
 <!-- O Modal (Escondido por padrão) -->
 <div id="meuModal" class="modal-essenze" style="display: none;" onclick="fecharModal()">
   <span class="fechar-modal">&times;</span>
-  <img id="img-modal" src="" alt="Foto ampliada">
+  <img id="img-modal" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Foto ampliada" style="display: none;">
 </div>
 
   </main>
@@ -121,6 +121,7 @@
       const img = document.getElementById("img-modal");
       
       img.src = caminhoDaImagem; 
+      img.style.display = "block";
       modal.style.display = "flex"; /* Acorda o modal e coloca no meio */
   }
   
