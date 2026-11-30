@@ -191,4 +191,66 @@ h1, h2, h3, h4 {
   object-position: top !important;
 }
 
+<article class="card-servico" data-categoria="cabelo">
+  <img src="../img/servico-cabelo.jpg" alt="Corte de cabelo" class="card-servico-img">
+  <h3>Corte de cabelo</h3>
+  <p>A partir de R$ 80,00</p>
+  <a href="servico-detalhe.html" class="link-servico">Ver detalhes</a>
+  
+  <!-- BOTÃO DE FAVORITO NOVO -->
+  <button class="btn-favorito" onclick="this.classList.toggle('favoritado')" aria-label="Favoritar serviço">❤️</button>
+</article>
+
+
+/* Estilos da Galeria */
+.galeria-flex {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap; /* Permite quebrar linha no celular */
+}
+
+.foto-galeria {
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: var(--raio);
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.foto-galeria:hover {
+  transform: scale(1.05); /* Efeito de zoom ao passar o mouse */
+}
+
+/* Estilos do Modal (A foto grande) */
+.modal-essenze {
+  display: none; /* Esse comando esconde a foto gigante por padrão */
+  position: fixed;
+  z-index: 9999;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.8);
+  align-items: center;
+  justify-content: center;
+}
+
+#img-modal {
+  max-width: 90%;
+  max-height: 90%;
+  border-radius: 8px;
+  box-shadow: 0 0 20px rgba(255,255,255,0.2);
+}
+
+.fechar-modal {
+  position: absolute;
+  top: 20px;
+  right: 40px;
+  color: white;
+  font-size: 40px;
+  font-weight: bold;
+  cursor: pointer;
+}
 
